@@ -1,4 +1,4 @@
-# Shivansh's Developer Portfolio 🚀
+# Pulkit's Developer Portfolio 🚀
 
 - [Introduction](introduction.md)
 - [Education](education.md)
